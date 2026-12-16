@@ -298,3 +298,6 @@ let g:UltiSnipsSnippetDirectories=[$HOME.'/.vim/UltiSnips']
 " current working directory
 
 set autochdir
+
+" This makes ToggleBG work somehow to switch light and dark backgrounds
+call togglebg#map("<F5>")
